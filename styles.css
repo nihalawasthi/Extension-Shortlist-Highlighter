@@ -1,0 +1,17 @@
+/* Shortlist Highlighter Styles */
+
+.keyword-highlighted {
+  background-color: var(--shortlist-highlight-bg, rgba(255, 235, 59, 0.6)) !important;
+  box-shadow: inset 3px 0 0 var(--shortlist-highlight-accent, #fbc02d) !important;
+}
+
+/* Alternative selector for Gmail email rows */
+[data-draggable-id].keyword-highlighted {
+  background-color: var(--shortlist-highlight-bg, rgba(255, 235, 59, 0.6)) !important;
+  box-shadow: inset 3px 0 0 var(--shortlist-highlight-accent, #fbc02d) !important;
+}
+
+.keyword-highlighted:hover,
+[data-draggable-id].keyword-highlighted:hover {
+  background-color: var(--shortlist-highlight-bg-hover, rgba(255, 235, 59, 0.8)) !important;
+}
