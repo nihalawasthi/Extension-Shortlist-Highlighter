@@ -1,5 +1,5 @@
-<img align="right" src="https://badgen.net/badge/Version/v1.0.0/:color?icon=github">
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=nihalawasthi.Extension-Shortlist-Highlighter">
+[![Version](https://badgen.net/badge/Version/v1.0.0/:color?icon=github)](https://github.com/)
+[![Visitors](https://visitor-badge.laobi.icu/badge?page_id=nihalawasthi.Extension-Shortlist-Highlighter)](https://github.com/)
 
 # Shortlist Highlighter
 
